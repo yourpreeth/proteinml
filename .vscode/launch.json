@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "Run full pipeline", "type": "debugpy", "request": "launch",
+      "program": "${workspaceFolder}/run_pipeline.py", "console": "integratedTerminal" },
+    { "name": "Pipeline (synthetic smoke test)", "type": "debugpy", "request": "launch",
+      "program": "${workspaceFolder}/run_pipeline.py", "args": ["--synthetic"],
+      "console": "integratedTerminal" },
+    { "name": "Streamlit app", "type": "debugpy", "request": "launch", "module": "streamlit",
+      "args": ["run", "app.py"], "console": "integratedTerminal" }
+  ]
+}

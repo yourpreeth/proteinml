@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# big / regenerated data
+data/raw/*.tsv
+data/raw/*.tmp
+data/processed/*.csv
+data/processed/*.npz
+
+# user accounts and secrets must never be committed
+data/users.db
+.streamlit/secrets.toml
+
+# fake-data test runs
+reports/synthetic/
+models/synthetic_model.joblib
+
+# the trained REAL model and its reports ARE committed (the deployed app needs them)
+!models/best_model.joblib
+!reports/*.png
+!reports/*.csv
+!reports/*.json
+!reports/*.txt
+!**/README.txt
