@@ -1,0 +1,39 @@
+{
+  "data_source": "uniprot",
+  "best_model": "SVM (RBF)",
+  "split_method": "alignment-30%id",
+  "n_train": 8176,
+  "n_test": 2068,
+  "test_metrics": {
+    "accuracy": 0.5855899419729207,
+    "balanced_accuracy": 0.5743054420895718,
+    "precision_macro": 0.5796775471883134,
+    "recall_macro": 0.5743054420895718,
+    "f1_macro": 0.5688671475081755,
+    "f1_weighted": 0.5762628619808251,
+    "mcc": 0.5025063714418029
+  },
+  "leakage_random_vs_cluster": {
+    "cluster": 0.218568665377176,
+    "random": 0.7432894094680332
+  },
+  "test_metrics_with_relative": {
+    "accuracy": 0.6310444874274661,
+    "balanced_accuracy": 0.6219027802681065,
+    "precision_macro": 0.6292777786874991,
+    "recall_macro": 0.6219027802681065,
+    "f1_macro": 0.6198091625474876,
+    "f1_weighted": 0.6254523159133903,
+    "mcc": 0.5570281328282048
+  },
+  "typical_query_metrics": {
+    "accuracy": 0.8448023426061494,
+    "balanced_accuracy": 0.8454641537043037,
+    "precision_macro": 0.8456384874569621,
+    "recall_macro": 0.8454641537043037,
+    "f1_macro": 0.8451784715011875,
+    "f1_weighted": 0.8452092858020718,
+    "mcc": 0.813610432613981
+  },
+  "leakage_note": "measured directly with alignments against all training sequences"
+}

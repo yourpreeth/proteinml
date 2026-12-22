@@ -1,0 +1,7 @@
+step,records
+raw records,12000
+has sequence and EC,12000
+single class only,10515
+standard amino acids only,10470
+length 50-1000,10470
+duplicates removed,10244
